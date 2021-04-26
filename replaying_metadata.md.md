@@ -19,13 +19,13 @@ git checkout master
 git pull
 ```
 
-[Install the MQTT mosquitto software](Using_the_Message_Bus.md#installing-the-message-bus-software) if it is not already installed on your machine.
+[Install the MQTT mosquitto software](using_the_message_bus.md#installing-the-message-bus-software) if it is not already installed on your machine.
 
 
 ## Starting the software
 
 ### Message Bus
-[Start the Message Bus](Using_the_Message_Bus.md#starting-the-message-bus) if it is not already running on your machine.
+[Start the Message Bus](using_the_message_bus.md#starting-the-message-bus) if it is not already running on your machine.
 
 
 ### Dialog Agent
@@ -75,5 +75,5 @@ jq < my_output_file.json > my_pretty_output_file.json
 
 Shut down the Dialog Agent, mosquitto_sub, and tail processes with [CTRL C] in their respective terminal windows.
 
-If you wish, [Shut down the Message Bus](Using_the_Message_Bus.md#stopping-the-message-bus) as appropriate for your operating system.
+If you wish, [Shut down the Message Bus](using_the_message_bus.md#stopping-the-message-bus) as appropriate for your operating system.
 
