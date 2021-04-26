@@ -96,15 +96,11 @@ sudo service mosquitto stop
 
 ### MacOS
 
-Find the process ID of the broker instance...
+Kill the process ID of the mosquitto broker:
 
 ```
 ps -aux | grep mosquitto
 mosquit+     866  0.0  0.0  28112  4164 ?  Ssl  11:13   0:05 /opt/local/sbin/mosquitto -c /opt/local/etc/mosquitto/mosquitto.conf
-```
 
-...and kill it:
-
-```
 kill 866
 ```
