@@ -108,8 +108,7 @@ sudo service mosquitto stop
 Kill the process ID of the mosquitto broker:
 
 ``` 
-ps -aux | grep mosquitto mosquit+     866  0.0  0.0  28112  4164 ?  Ssl
-11:13   0:05 /opt/local/sbin/mosquitto -c
+ps -aux | grep mosquitto mosquit+     866  0.0  0.0  28112  4164 ?  Ssl 11:13   0:05 /opt/local/sbin/mosquitto -c
 /opt/local/etc/mosquitto/mosquitto.conf
 
 kill 866 
