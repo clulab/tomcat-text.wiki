@@ -1,6 +1,6 @@
 # Generating Auto-Documentation of the Information Extraction Grammars
 
-The underlying library used for information extraction (IE) now supports [auto-documentation of an IE grammar](https://github.com/clulab/processors/pull/502).  As a happy consequence, now users of `tomcat-text` can use this functionality to generate markdown files to understand the IE out better.
+The underlying library used for information extraction (IE) now supports [auto-documentation of an IE grammar](https://github.com/clulab/processors/pull/502).  As a happy consequence, now users of `tomcat-text` can use this functionality to generate Markdown files to understand the IE output better.
 
 ## How to generate the documentation
 
@@ -10,7 +10,7 @@ To run this, from the command line:
 
   > sbt "runMain org.clulab.asist.RunGrammarDemo [outputdir] [masterfile]"
 
-where ```[outputdir]``` is the location where you want the two files written and ```[masterfile]``` is the path to the master file _inside the jar_ (i.e., relative to `src/main/resources`, and with a leading `/`).
+where `[outputdir]` is the location where you want the two files written and `[masterfile]` is the path to the master file _inside the JAR_ (i.e., relative to `src/main/resources`, and with a leading `/`).
 As an example, the primary master file for the ASIST tomcat-text program is [here](https://github.com/clulab/tomcat-text/blob/master/src/main/resources/org/clulab/asist/grammars/master.yml), so you would use this invocation:
 
   > sbt "runMain org.clulab.asist.RunGrammarDemo [outputdir] /org/clulab/asist/grammars/master.yml"
