@@ -1,8 +1,8 @@
 # Generating Auto-Documentation of the Information Extraction Grammars
 
-The underlying library used for information extraction (IE) now supports auto-documentation of an IE grammar (https://github.com/clulab/processors/pull/502).  As a happy consequence, now users of tomcat-text can use this functionality to generate markdown files to understand the IE out better.
+The underlying library used for information extraction (IE) now supports [auto-documentation of an IE grammar](https://github.com/clulab/processors/pull/502).  As a happy consequence, now users of `tomcat-text` can use this functionality to generate markdown files to understand the IE out better.
 
-## How to generate
+## How to generate the documentation
 
 There is an app that can be run [org.clulab.asist.RunGrammarDemo](https://github.com/clulab/tomcat-text/blob/master/src/main/scala/org/clulab/asist/RunGrammarDemo.scala) that will generate these files.
 
