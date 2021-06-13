@@ -30,7 +30,7 @@ This view is organized by Extraction type (i.e., the Mention _label_), with some
 - **rules**: a list of the internal rules that are used to extract these Mentions.
 - **label hierarchy**: the ordered list of labels for the Mention based on the internal Mention taxonomy.  The first label is the most specific and the last is the most general.
 - **priorities**: the epochs in which the rules to extract these mentions are applied.  Lower priorities are extracted _first_, and so higher priority rules can find Mentions composed of earlier found Mentions.
-- **keep**: whether or not Mentions of this type are kept in an of themselves, note that if a `keep=false` Mention becomes an argument of a `keep=true` Mention, then it _will_ be kept, but _as the argument only_.
+- **keep**: whether or not Mentions of this type are kept in and of themselves. Note that if a `keep=false` Mention becomes an argument of a `keep=true` Mention, then it _will_ be kept, but _as the argument only_.
 - **arguments**: If there are no arguments for Mentions of this type, that will be displayed.  Else, the argument info will be given in a second table.
 
 #### Argument information:
